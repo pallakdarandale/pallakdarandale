@@ -28,7 +28,6 @@
 - 🎓 Third-year B.Tech Information Technology student at VIT Vellore.
 - 💻 Interested in Software Development and Problem Solving.
 - 🧠 Practicing Data Structures & Algorithms.
-- ☁️ Exploring AWS and Cloud Architecture.
 - 🤖 Certified in Generative AI by IBM.
 - 🌱 Always eager to learn, collaborate and explore new technologies.
 
@@ -36,34 +35,24 @@
 
 ## 💻 Technical Skills
 
-### Programming Languages
+### 💡 Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,html,css" />
 </p>
 
-### Databases & Tools
+### 🗄️ Databases & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github" />
+<img src="https://skillicons.dev/icons?i=mongodb,git,github" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-### Cloud & AWS
-
-<p>
-<img src="https://img.shields.io/badge/AWS-Cloud%20Architecture-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-</p>
-
-### Core Concepts
+### 📚 Core Concepts
 
 - Data Structures & Algorithms
 - Database Management Systems
 - Generative AI Fundamentals
-- Cloud Architecture Design
 - Problem Solving
 
 ---
@@ -93,9 +82,6 @@
 ## 🏆 Achievements & Activities
 
 - 🥇 Secured **Top 10** among participating teams in the UI/UX Design Hackathon organized by Google Developer Group (GDG), VIT Vellore.
-- 💡 Active member of **IEEE Information Society, VIT Vellore**.
-- 🤝 Participated in technical sessions, workshops and student community activities.
-- ☁️ Worked on AWS cloud architecture concepts as part of a Cloud Architecture Design course.
 
 ---
 
@@ -120,6 +106,8 @@
 <a href="https://leetcode.com/u/pallak9767/">
 <img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
+<!-- Add your LinkedIn URL here -->
 
 <br/><br/>
 
